@@ -276,6 +276,9 @@ The following items remain to be confirmed by the team and/or supervisor:
 - Actual implementation progress, including repository, datasets, notebooks, model results, UI screenshots, APIs, and deployment evidence.
 - Whether volunteer usability testing is permitted and what consent process is required.
 
+<img width="1568" height="3056" alt="workflow" src="https://github.com/user-attachments/assets/a0e317db-c1c8-4ea2-a334-ad076c94d03f" />
+
+
 ## References
 
 1. World Health Organization. “Ambient (outdoor) air pollution.” Fact sheet, 24 October 2024.  
